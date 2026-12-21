@@ -1,0 +1,31 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+out/
+Debug/
+Release/
+
+# VS Code (contains machine-specific compiler/workspace paths)
+.vscode/
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary / log files
+*.log
+*.tmp
+*.bak
